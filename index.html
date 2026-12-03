@@ -1,0 +1,490 @@
+
+<!DOCTYPE html>
+<html lang="az">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="SocialLink - Bütün sosial şəbəkələr bir məkanda.">
+    <title>SocialLink | Sosial Dünyan</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <!-- Sosial şəbəkə loqoları -->
+    <link rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+
+    <script src="script.js" defer></script>
+</head>
+
+<body>
+
+    <!-- HEADER -->
+    <header class="header">
+        <a href="#home" class="logo">
+            <span class="logo-icon">S</span>
+            Social<span>Link</span>
+        </a>
+
+        <nav class="navbar">
+            <a href="#home">Ana səhifə</a>
+            <a href="#networks">Şəbəkələr</a>
+            <a href="#about">Haqqımızda</a>
+            <a href="#contact">Əlaqə</a>
+        </nav>
+
+        <div class="header-actions">
+            <button id="themeToggle" class="theme-btn"
+                aria-label="Rəng rejimini dəyiş">
+                <i class="fa-solid fa-moon"></i>
+            </button>
+
+            <a href="#networks" class="header-btn">Kəşf et ↗</a>
+        </div>
+    </header>
+
+    <main>
+
+        <!-- HERO -->
+        <section class="hero" id="home">
+
+            <div class="hero-content">
+
+                <span class="eyebrow">
+                    ✦ Rəqəmsal dünyaya xoş gəlmisiniz
+                </span>
+
+                <h1>
+                    Bütün sosial
+                    <span>şəbəkələr</span>
+                    bir məkanda.
+                </h1>
+
+                <p>
+                    Sevdiyin sosial platformaları kəşf et,
+                    dostlarınla əlaqədə qal və rəqəmsal
+                    dünyanı bir kliklə araşdır.
+                </p>
+
+                <div class="hero-buttons">
+                    <a href="#networks" class="primary-btn">
+                        Şəbəkələri kəşf et →
+                    </a>
+
+                    <a href="#about" class="secondary-btn">
+                        Ətraflı məlumat
+                    </a>
+                </div>
+
+                <div class="hero-stats">
+                    <div>
+                        <strong id="heroPlatformCount">07+</strong>
+                        <small>Sosial platforma</small>
+                    </div>
+
+                    <div>
+                        <strong>01</strong>
+                        <small>Ortaq məkan</small>
+                    </div>
+
+                    <div>
+                        <strong>∞</strong>
+                        <small>İmkanlar</small>
+                    </div>
+                </div>
+
+            </div>
+
+            <div class="hero-visual">
+
+                <div class="visual-circle circle-one"></div>
+                <div class="visual-circle circle-two"></div>
+
+                <div class="floating-card card-instagram">
+                    <i class="fa-brands fa-instagram"></i>
+                </div>
+
+                <div class="floating-card card-facebook">
+                    <i class="fa-brands fa-facebook-f"></i>
+                </div>
+
+                <div class="floating-card card-youtube">
+                    <i class="fa-brands fa-youtube"></i>
+                </div>
+
+                <div class="floating-card card-tiktok">
+                    <i class="fa-brands fa-tiktok"></i>
+                </div>
+
+                <div class="main-visual-card">
+                    <div class="visual-logo">S</div>
+                    <h3>SocialLink</h3>
+                    <p>Your social world, connected.</p>
+                    <div class="visual-dots">● ● ● ● ●</div>
+                </div>
+
+            </div>
+        </section>
+
+
+        <!-- STATISTIKA -->
+        <section class="statistics">
+
+            <div class="stat-box">
+                <div class="stat-icon">
+                    <i class="fa-solid fa-globe"></i>
+                </div>
+                <strong id="totalPlatforms">7</strong>
+                <p>Ümumi platforma</p>
+            </div>
+
+            <div class="stat-box">
+                <div class="stat-icon">
+                    <i class="fa-solid fa-heart"></i>
+                </div>
+                <strong id="favoriteCount">0</strong>
+                <p>Favoritlərim</p>
+            </div>
+
+            <div class="stat-box">
+                <div class="stat-icon">
+                    <i class="fa-solid fa-eye"></i>
+                </div>
+                <strong id="visibleCount">7</strong>
+                <p>Göstərilən nəticə</p>
+            </div>
+
+        </section>
+
+
+        <!-- SOSIAL SEBEKELER -->
+        <section class="networks section" id="networks">
+
+            <div class="section-heading">
+                <span class="eyebrow">SOSİAL PLATFORMALAR</span>
+
+                <h2>
+                    Rəqəmsal dünyanı
+                    <span>kəşf et</span>
+                </h2>
+
+                <p>
+                    İstədiyin platformanı seç və bir kliklə keçid et.
+                </p>
+            </div>
+
+            <!-- AXTARIŞ -->
+            <div class="search-box">
+                <i class="fa-solid fa-magnifying-glass"></i>
+
+                <input
+                    type="text"
+                    id="searchInput"
+                    placeholder="Sosial şəbəkə axtar..."
+                >
+            </div>
+
+            <!-- FILTER -->
+            <div class="filter-buttons">
+
+                <button class="filter-btn active" data-filter="all">
+                    Hamısı
+                </button>
+
+                <button class="filter-btn" data-filter="social">
+                    Sosial
+                </button>
+
+                <button class="filter-btn" data-filter="video">
+                    Video
+                </button>
+
+                <button class="filter-btn" data-filter="messaging">
+                    Mesajlaşma
+                </button>
+
+                <button class="filter-btn" data-filter="professional">
+                    Peşəkar
+                </button>
+
+                <button class="filter-btn" data-filter="favorites">
+                    <i class="fa-solid fa-heart"></i> Favoritlər
+                </button>
+
+            </div>
+
+
+            <!-- PLATFORMALAR -->
+            <div class="network-grid" id="networkGrid">
+
+                <a class="network-card instagram"
+                   data-category="social"
+                   data-name="Instagram"
+                   href="https://www.instagram.com/"
+                   target="_blank"
+                   rel="noopener noreferrer">
+
+                    <button class="favorite-btn"
+                        aria-label="Instagramı favoritlərə əlavə et">
+                        <i class="fa-regular fa-heart"></i>
+                    </button>
+
+                    <div class="network-icon">
+                        <i class="fa-brands fa-instagram"></i>
+                    </div>
+
+                    <h3>Instagram</h3>
+                    <p>Foto və videolarla anlarını paylaş.</p>
+                    <span class="visit-link">Keçid et ↗</span>
+                </a>
+
+
+                <a class="network-card facebook"
+                   data-category="social"
+                   data-name="Facebook"
+                   href="https://www.facebook.com/"
+                   target="_blank"
+                   rel="noopener noreferrer">
+
+                    <button class="favorite-btn"
+                        aria-label="Facebooku favoritlərə əlavə et">
+                        <i class="fa-regular fa-heart"></i>
+                    </button>
+
+                    <div class="network-icon">
+                        <i class="fa-brands fa-facebook-f"></i>
+                    </div>
+
+                    <h3>Facebook</h3>
+                    <p>Dostlarınla əlaqədə qal və yenilikləri izlə.</p>
+                    <span class="visit-link">Keçid et ↗</span>
+                </a>
+
+
+                <a class="network-card tiktok"
+                   data-category="video"
+                   data-name="TikTok"
+                   href="https://www.tiktok.com/"
+                   target="_blank"
+                   rel="noopener noreferrer">
+
+                    <button class="favorite-btn"
+                        aria-label="TikToku favoritlərə əlavə et">
+                        <i class="fa-regular fa-heart"></i>
+                    </button>
+
+                    <div class="network-icon">
+                        <i class="fa-brands fa-tiktok"></i>
+                    </div>
+
+                    <h3>TikTok</h3>
+                    <p>Əyləncəli və yaradıcı videoları kəşf et.</p>
+                    <span class="visit-link">Keçid et ↗</span>
+                </a>
+
+
+                <a class="network-card youtube"
+                   data-category="video"
+                   data-name="YouTube"
+                   href="https://www.youtube.com/"
+                   target="_blank"
+                   rel="noopener noreferrer">
+
+                    <button class="favorite-btn"
+                        aria-label="YouTube-u favoritlərə əlavə et">
+                        <i class="fa-regular fa-heart"></i>
+                    </button>
+
+                    <div class="network-icon">
+                        <i class="fa-brands fa-youtube"></i>
+                    </div>
+
+                    <h3>YouTube</h3>
+                    <p>Maraqlı videolar və faydalı dərslər izlə.</p>
+                    <span class="visit-link">Keçid et ↗</span>
+                </a>
+
+
+                <a class="network-card telegram"
+                   data-category="messaging"
+                   data-name="Telegram"
+                   href="https://telegram.org/"
+                   target="_blank"
+                   rel="noopener noreferrer">
+
+                    <button class="favorite-btn"
+                        aria-label="Telegramı favoritlərə əlavə et">
+                        <i class="fa-regular fa-heart"></i>
+                    </button>
+
+                    <div class="network-icon">
+                        <i class="fa-brands fa-telegram"></i>
+                    </div>
+
+                    <h3>Telegram</h3>
+                    <p>Sürətli mesajlaşma və məlumat paylaşımı.</p>
+                    <span class="visit-link">Keçid et ↗</span>
+                </a>
+
+
+                <a class="network-card linkedin"
+                   data-category="professional"
+                   data-name="LinkedIn"
+                   href="https://www.linkedin.com/"
+                   target="_blank"
+                   rel="noopener noreferrer">
+
+                    <button class="favorite-btn"
+                        aria-label="LinkedIn-i favoritlərə əlavə et">
+                        <i class="fa-regular fa-heart"></i>
+                    </button>
+
+                    <div class="network-icon">
+                        <i class="fa-brands fa-linkedin-in"></i>
+                    </div>
+
+                    <h3>LinkedIn</h3>
+                    <p>Peşəkar əlaqələrini və karyeranı inkişaf etdir.</p>
+                    <span class="visit-link">Keçid et ↗</span>
+                </a>
+
+
+                <a class="network-card twitter"
+                   data-category="social"
+                   data-name="X"
+                   href="https://x.com/"
+                   target="_blank"
+                   rel="noopener noreferrer">
+
+                    <button class="favorite-btn"
+                        aria-label="X-i favoritlərə əlavə et">
+                        <i class="fa-regular fa-heart"></i>
+                    </button>
+
+                    <div class="network-icon">
+                        <i class="fa-brands fa-x-twitter"></i>
+                    </div>
+
+                    <h3>X (Twitter)</h3>
+                    <p>Gündəlik xəbərləri və fikirləri izlə.</p>
+                    <span class="visit-link">Keçid et ↗</span>
+                </a>
+
+            </div>
+
+            <p id="emptyMessage" class="empty-message" hidden>
+                Axtarışınıza uyğun sosial şəbəkə tapılmadı.
+            </p>
+
+        </section>
+
+
+        <!-- HAQQIMIZDA -->
+        <section class="about section" id="about">
+
+            <span class="eyebrow">BİZİM HAQQIMIZDA</span>
+
+            <h2>Əlaqənin ən asan yolu.</h2>
+
+            <p>
+                SocialLink müxtəlif sosial şəbəkələrə vahid
+                səhifədən rahat keçid etmək üçün hazırlanmış
+                veb-layihədir. Platforma HTML, CSS və JavaScript
+                texnologiyalarından istifadə etməklə yaradılmışdır.
+                Məqsəd sosial platformaları bir məkanda toplamaq,
+                istifadəçilərə rahat axtarış və seçim imkanı verməkdir.
+            </p>
+
+        </section>
+
+
+        <!-- TEXNOLOGIYALAR -->
+        <section class="technology section">
+
+            <div class="section-heading">
+                <span class="eyebrow">İSTİFADƏ OLUNAN TEXNOLOGİYALAR</span>
+                <h2>Layihənin <span>texniki tərəfi</span></h2>
+                <p>Saytın hazırlanmasında istifadə edilən əsas texnologiyalar.</p>
+            </div>
+
+            <div class="technology-grid">
+
+                <div class="technology-card">
+                    <i class="fa-brands fa-html5 html-logo"></i>
+                    <h3>HTML5</h3>
+                    <p>Veb-səhifənin strukturunu və məzmununu yaradır.</p>
+                </div>
+
+                <div class="technology-card">
+                    <i class="fa-brands fa-css3-alt css-logo"></i>
+                    <h3>CSS3</h3>
+                    <p>Dizaynı, rəngləri və animasiyaları tənzimləyir.</p>
+                </div>
+
+                <div class="technology-card">
+                    <i class="fa-brands fa-js js-logo"></i>
+                    <h3>JavaScript</h3>
+                    <p>Axtarış, filtrləmə və interaktivliyi təmin edir.</p>
+                </div>
+
+            </div>
+
+        </section>
+
+
+<!-- ƏLAQƏ VƏ MÜƏLLİF -->
+<section class="contact section" id="contact">
+
+    <div class="contact-content">
+
+        <span class="eyebrow">ƏLAQƏ VƏ LAYİHƏ</span>
+
+        <h2>Rəqəmsal dünyada <span>birlikdə!</span></h2>
+
+        <p>
+            SocialLink layihəsi İnternet texnologiyaları
+            fənni çərçivəsində HTML, CSS və JavaScript
+            vasitəsilə hazırlanmışdır.
+        </p>
+
+        <div class="author-card">
+
+            <div class="author-icon">
+                <i class="fa-solid fa-user-graduate"></i>
+            </div>
+
+            <div>
+                <h3>Layihənin müəllifi</h3>
+                <p>Ad, soyad: Aysel Bayramova</p>
+                <p>Fənn: İnternet texnologiyaları</p>
+            </div>
+
+        </div>
+
+        <div class="contact-note">
+            <i class="fa-solid fa-envelope"></i>
+            <span>SocialLink – Sosial şəbəkələr bir məkanda.</span>
+        </div>
+
+    </div>
+
+</section>
+
+    </main>
+
+
+    <!-- FOOTER -->
+    <footer class="footer">
+
+        <a href="#home" class="logo">
+            <span class="logo-icon">S</span>
+            Social<span>Link</span>
+        </a>
+
+        <p>© 2026 SocialLink. Bütün hüquqlar qorunur.</p>
+
+        <a href="#home">Yuxarı qayıt ↑</a>
+
+    </footer>
+
+</body>
+</html>
